@@ -1,0 +1,8 @@
+config gadget 'main'
+	option enabled '1'
+	option profile 'rndis-software'
+	option acm '0'
+	option serial 'auto'
+	option vid '0x18d1'
+	option dev_mac 'auto'
+	option host_mac 'auto'
