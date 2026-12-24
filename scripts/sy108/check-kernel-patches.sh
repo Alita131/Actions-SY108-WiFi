@@ -27,7 +27,8 @@ if [ ! -d "$PATCH_DIR" ]; then
 fi
 
 NPATCH=$(ls "$PATCH_DIR"/*.patch 2>/dev/null | wc -l | tr -d ' ')
-EXPECT_PATCHES=12
+# 12 upstream patches + 0013-arm64-dts-sy108-enable-usb21400000-host.patch
+EXPECT_PATCHES=13
 echo "== kernel patch check: $KVER against $NPATCH patches"
 if [ "$NPATCH" -ne "$EXPECT_PATCHES" ]; then
 	echo "::error::expected $EXPECT_PATCHES kernel patches, found $NPATCH"
