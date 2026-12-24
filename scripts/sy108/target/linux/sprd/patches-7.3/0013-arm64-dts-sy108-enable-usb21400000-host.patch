@@ -10,7 +10,6 @@ RNDIS gadget on usb3@29100000 keeps dr_mode = peripheral and is untouched.
  1 file changed, 3 insertions(+), 3 deletions(-)
 
 diff --git a/arch/arm64/boot/dts/sprd/udx710-sy108-unused.dtsi b/arch/arm64/boot/dts/sprd/udx710-sy108-unused.dtsi
-index 1111111..2222222 100644
 --- a/arch/arm64/boot/dts/sprd/udx710-sy108-unused.dtsi
 +++ b/arch/arm64/boot/dts/sprd/udx710-sy108-unused.dtsi
 @@ -21,6 +21,6 @@
@@ -18,8 +17,8 @@ index 1111111..2222222 100644
  };
  
 -&{/soc/ipa/usb3@21400000} { status = "disabled"; };
-+&{/soc/ipa/usb3@21400000} { status = "okay"; };
 -&{/soc/ipa/usb3@21400000/dwc3@21400000} { status = "disabled"; };
-+&{/soc/ipa/usb3@21400000/dwc3@21400000} { status = "okay"; dr_mode = "host"; };
 -&pc7 { status = "disabled"; };
++&{/soc/ipa/usb3@21400000} { status = "okay"; };
++&{/soc/ipa/usb3@21400000/dwc3@21400000} { status = "okay"; dr_mode = "host"; };
 +&pc7 { status = "okay"; };
